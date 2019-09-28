@@ -9,8 +9,8 @@
 
 **Anthracite block** (unshaped): made from 9 anthracite. >> 1 anthracite block
 
-![Recipe npk fertilizer](https://drive.google.com/file/d/1OzuzDD60vaAvKqy2diQM1ISQj7goiNje/view)
-![Recipe gunpowder](https://lh6.googleusercontent.com/89-0IjINLEwfhDnCKFqhRSTqacqI4_kpQeSrgE_gGR2YaqvSdfVINrLGfUlwaJSdVt7hjk_8DH7m8Q=w1920-h966)
+![Recipe npk fertilizer](https://raw.githubusercontent.com/waylanderou/almost-all-the-ores/master/recipe%20(2).png)
+![Recipe gunpowder](https://raw.githubusercontent.com/waylanderou/almost-all-the-ores/master/recipe%20(1).png)
 
 ## Underground Generation
 
