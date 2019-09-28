@@ -27,8 +27,10 @@ Some ores only spawn in the Nether: nether gold ore, nether coal ore, nether mit
 
 ## Information about some blocks
 
-Platinum group metals (platinum, rhodium, palladium, ruthenium, osmium, iridium) are drops from 2 blocks :
+Platinum group metals (platinum, rhodium, palladium, ruthenium, osmium, iridium) are drops from 2 blocks: 
+
 **Common platinum group metals** block drops _platinum_ (65% chance), _osmium_ (20%), _iridium_ (15%)
+
 **Rare platinum group metals** block drops _rhodium_ (15%), _palladium_ (70%), _ruthenium_ (15%)
 
 They spawn in all biomes when enabled.
