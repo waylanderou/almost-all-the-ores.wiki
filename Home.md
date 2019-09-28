@@ -4,9 +4,12 @@
 ## Recipes
 
 **Gunpowder** (unshaped): made from 6 saltpeter, 1 sulfur dust and 1 charcoal. >> 10 gunpowder
+
 **Fertilizer** (unshaped): made from 1 guano, 1 phosphorite and 1 potassium ore (Carnallite, Sylvite, Polyhalite, Kainite, Langbeinite). >> 6 fertilizer.
+
 **Anthracite block** (unshaped): made from 9 anthracite. >> 1 anthracite block
-![Recipe npk fertilizer](https://lh6.googleusercontent.com/txxkAGcLjGFz_oT-RXqD5CUc0EwNEbB-u8aOWWJkVFmt0VuILRcW2n8BgUhwK9Nc3WZKdCRXadkJnQ=w1920-h966)
+
+![Recipe npk fertilizer](https://drive.google.com/file/d/1OzuzDD60vaAvKqy2diQM1ISQj7goiNje/view)
 ![Recipe gunpowder](https://lh6.googleusercontent.com/89-0IjINLEwfhDnCKFqhRSTqacqI4_kpQeSrgE_gGR2YaqvSdfVINrLGfUlwaJSdVt7hjk_8DH7m8Q=w1920-h966)
 
 ## Underground Generation
