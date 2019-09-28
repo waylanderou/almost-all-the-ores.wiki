@@ -1,1 +1,1 @@
-Welcome to the almost-all-the-ores wiki!
+# Welcome to the Almost all the Ores wiki!
