@@ -28,13 +28,13 @@ Some ores only spawn in the Nether: nether gold ore, nether coal ore, nether mit
 ## Information about some blocks
 
 Platinum group metals (platinum, rhodium, palladium, ruthenium, osmium, iridium) are drops from 2 blocks :
-Common platinum group metals drops platinum (65%), osmium (20%), iridium (15%)
-Rare platinum group metals drops rhodium (15%), palladium (70%), ruthenium(15%)
+**Common platinum group metals** block drops _platinum_ (65% chance), _osmium_ (20%), _iridium_ (15%)
+**Rare platinum group metals** block drops _rhodium_ (15%), _palladium_ (70%), _ruthenium_ (15%)
 
 They spawn in all biomes when enabled.
 You can enable/disable/config these two blocks separately in the config file.
 
-Fun fact : Mithril ore emits a light level of 7.
+_Fun fact_ : Mithril ore emits a light level of 7.
 
 
 ## Information for mod developpers
