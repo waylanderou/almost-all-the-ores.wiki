@@ -43,6 +43,8 @@ _Fun fact_ : Mithril ore emits a light level of 7.
 
 You can look for tags [here](https://drive.google.com/open?id=1rKEwyd4F62oK5KrerS7pMAqumVNUVAj80HaLleeebIA) if you want to use this mod’s items in your recipes.
 
+PGMs items are simply registered under their names in tags, e.g. iridium is registered under forge:ores/iridium
+
 
 ## Known bugs with other mods
 
