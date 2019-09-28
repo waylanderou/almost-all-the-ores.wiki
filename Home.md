@@ -3,17 +3,17 @@
 
 ## Recipes
 
-**Gunpowder ** (unshaped): made from 6 saltpeter, 1 sulfur dust and 1 charcoal. >> 10 gunpowder
-**Fertilizer ** (unshaped): made from 1 guano, 1 phosphorite and 1 potassium ore (Carnallite, Sylvite, Polyhalite, Kainite, Langbeinite). >> 6 fertilizer.
+**Gunpowder** (unshaped): made from 6 saltpeter, 1 sulfur dust and 1 charcoal. >> 10 gunpowder
+**Fertilizer** (unshaped): made from 1 guano, 1 phosphorite and 1 potassium ore (Carnallite, Sylvite, Polyhalite, Kainite, Langbeinite). >> 6 fertilizer.
 **Anthracite block** (unshaped): made from 9 anthracite. >> 1 anthracite block
-![Recipe npk fertilizer](https://drive.google.com/open?id=1OzuzDD60vaAvKqy2diQM1ISQj7goiNje)
-![Recipe gunpowder](https://drive.google.com/open?id=16yZFxsGiAO8gdU9sgxOxUHDRTCP-Qa7x)
+![Recipe npk fertilizer](https://lh6.googleusercontent.com/txxkAGcLjGFz_oT-RXqD5CUc0EwNEbB-u8aOWWJkVFmt0VuILRcW2n8BgUhwK9Nc3WZKdCRXadkJnQ=w1920-h966)
+![Recipe gunpowder](https://lh6.googleusercontent.com/89-0IjINLEwfhDnCKFqhRSTqacqI4_kpQeSrgE_gGR2YaqvSdfVINrLGfUlwaJSdVt7hjk_8DH7m8Q=w1920-h966)
 
 ## Underground Generation
 
-**Nitratine **only spawns in dry biomes, where downfall is inferior to 0.25. At the time of writing this, such biomes are : Desert biomes, Badlands biomes and Savanna. If you have custom biomes from mods which meet the downfall criteria, Nitratine will spawn in them too.
+**Nitratine** only spawns in dry biomes, where downfall is inferior to 0.25. At the time of writing this, such biomes are : Desert biomes, Badlands biomes and Savanna. If you have custom biomes from mods which meet the downfall criteria, Nitratine will spawn in them too.
 
-**Sulfur **spawns uncommonly in the overworld, in the form of pyrite in all biomes, and in the native form only in cold or warm biomes. It spawns much more frequently in the Nether as native sulfur.
+**Sulfur** spawns uncommonly in the overworld, in the form of pyrite in all biomes, and in the native form only in cold or warm biomes. It spawns much more frequently in the Nether as native sulfur.
 
 Some gems ores only spawn in certain biomes. You can look up the complete list [here](https://drive.google.com/open?id=1rKEwyd4F62oK5KrerS7pMAqumVNUVAj80HaLleeebIA).
 
