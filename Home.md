@@ -14,6 +14,14 @@
 
 ## Underground Generation
 
+**Peat** occurs in cold/temperate humid biomes (downfall > 0.75) like forest. It occurs much more frequently in very humid biomes like swamps (downfall > 0.85). It can be used in furnaces to burn 3 items.
+
+**Lignite** occurs in every biome. Burntime: 5 items.
+
+**Bituminous coal** occurs in every biome. Burntime: 8 items.
+
+**Anthracite** occurs in every biome. Burntime: 10 items. An anthracite block can burn up to 100 items.
+
 **Nitratine** only spawns in dry biomes, where downfall is inferior to 0.25. At the time of writing this, such biomes are : Desert biomes, Badlands biomes and Savanna. If you have custom biomes from mods which meet the downfall criteria, Nitratine will spawn in them too.
 
 **Sulfur** spawns uncommonly in the overworld, in the form of pyrite in all biomes, and in the native form only in cold or warm biomes. It spawns much more frequently in the Nether as native sulfur.
