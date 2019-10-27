@@ -49,8 +49,14 @@ _Fun fact_ : Mithril ore emits a light level of 7.
 
 ## The Stone Age
 
-This is a feature added in 1.0.1.0. You can activate this option in the configuration file (requires restart). With this enabled, you can't get metals until you have a refiner. This feature is intended to add a real early game stage, because the refiner is expensive enough to make: you won't have one on the first day... You need around 30 chrysocolla gems to make all the mechanisms. This gem spawns between layer 25 and 50, typically in veins of 3-6 blocks. It is not so common, so maybe you should not rush into the iron age, and prepare yourself to spend some time without metals. Of course, chrysocolla ore spawning is automatically enabled if you activate the stone age option, do not worry about that. There is a flint shears recipe to help you get a bed before you have iron, because you know, the phantoms ! Only 42 durability and cannot be used on leaves or grass.
+This is a feature added in 1.0.1.0. You can activate this option in the configuration file (requires restart). With this enabled, you can't get metals until you have a refiner. This feature is intended to add a real early game stage, because the refiner is expensive enough to make: you won't have one on the first day... You need around 30 chrysocolla gems to make all the mechanisms. This gem spawns between layer 25 and 50, typically in veins of 3-6 blocks. It is not so common, so maybe you should not rush into the iron age, and prepare yourself to spend some time without metals. Of course, chrysocolla ore spawning is automatically enabled if you activate the stone age option, do not worry about that. 
+
+There is a flint shears recipe to help you get a bed before you have iron, because you know, the phantoms ! Only 42 durability and cannot be used on leaves or grass.
+
 Copper minerals harvest level is changed from 1 (default) to 2, so you can't just bypass the stage where you have to make a refiner. Other metals minerals harvest level remains untouched, because it is already high enough (2 or 3).
+
+If you need to use iron ore for other mods, you should use _Refined Iron Ore_, as it is now the only item registered under the following tag: _forge:ores/iron_. You can make some by refining any iron mineral (Hematite, Magnetite, Limonite, Siderite, Telluric Iron).
+
 JEI is recommended to know how to build the refiner as it has several parts, and you would definitely not guess how to build one on your own. However, I did not add JEI integration yet for the refiner recipes themselves, meaning that you can't know what the output materials are going to be. For now the only refiner recipes added are: refined iron ore from iron minerals, sulphur dust from pyrite. Those recipes are loaded only if the stone age option is enabled, because otherwise it does not make any sense to have them.
 
 
