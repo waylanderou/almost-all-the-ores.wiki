@@ -66,7 +66,11 @@ You can look for tags [here](https://drive.google.com/open?id=1rKEwyd4F62oK5Krer
 
 PGMs items are simply registered under their names in tags, e.g. iridium is registered under forge:ores/iridium
 
+# About the Refiner
+
 You can make refiner recipes as it is Json based. Look inside the recipe folder to learn how to use it. You can use the "stoneagecondition" I made for my recipes if you need it, look at existing recipes to learn how to use it.
+
+If you want to make a refiner recipe that uses sulfuric acid in the left-upper slot, just make your recipe filename ends in _acid. e.g. mysuperrecipe_acid.json
 
 
 ## Known bugs with other mods
