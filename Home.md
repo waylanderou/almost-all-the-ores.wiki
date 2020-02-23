@@ -72,7 +72,29 @@ You can make refiner recipes as it is Json based. Look inside the recipe folder 
 
 If you want to make a refiner recipe that uses sulfuric acid in the left-upper slot, just make your recipe filename ends in _acid. e.g. mysuperrecipe_acid.json
 
+## Compatibility with other mods
 
-## Known bugs with other mods
+Here's a list of mods working and not working alongside AatO, based on tests and user reports. Some have very good synergy while it's just pointless to have others installed alongside AatO.
 
-Enabling the _hookVanillaGenOnly_ option in config causes a ConcurrentModificationException if you have JAOPCA installed.
+**Tools for AatO Gems** (1.14.4, 1.15.x) : Of course my own addon works perfectly fine with AatO.
+
+**Easy Steel & More** (versions tested 1.15.2-1.1.43) : this mod works perfectly alongside AatO : its ores don't spawn, and AatO's ores can be used in all its recipes (e.g. crackhammer). You should also know that you can't crush AatO's iron ores with the crackhammer, so you have to use iron ingots so make steel. That's the only problem we found.
+
+**Underground Materials** (1.15.x-1.3.2) : No problems found so far.
+
+The most common problem with other mods is they don't use tags in their recipes, or only in certain recipes, so it's pointless to have them.
+The second most annoying one is the way mods add ores to biomes : sometimes they do it in a way you can't prevent their ores from spawning, and then you have to disabled everything in their config manually.
+
+**Silent's Gems** (1.15.2-3.5.1+84): Ore generation can't be prevented by AatO. Some recipes uses tags like gem lamps and soul urns, _but_ some other recipes don't use tags, e.g. gem blocks, shards from gems. Also, some ores don't have a replacement in AatO, e.g. chaos ore. You'd have to set _handleEverythingInOverworld _to false in AatO's config, and manually disable Silent's ores in its config.
+
+**Gems Plus Plus** (1.15.2 - 1.6.1) : Ore generation can't be prevented by AatO, and their recipes don't use tags.
+
+**Just Another Ruby Mod** (1.15.2) : Generation is blocked, but their recipes don't use tags, so you can't use AatO's items (gems/ores) with that mod.
+
+**More Ores in One** (1.0b_1.15.1) : Generation is blocked, but their recipes don't use tags.
+
+**Simple Ores** (1.14.4) : Generation is blocked, their recipes use tags, _except their smelting recipes_, so in the end you can't craft anything.
+
+### Known critical bugs with other mods
+
+Enabling the _hookVanillaGenOnly_ option in config causes a ConcurrentModificationException if you have **JAOPCA** installed.
