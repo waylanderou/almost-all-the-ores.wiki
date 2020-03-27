@@ -1,7 +1,8 @@
 # Welcome to the Almost all the Ores wiki!
 
+## Default features
 
-## Recipes
+### Recipes
 
 **Gunpowder** (unshaped): made from 6 saltpeter, 1 sulfur dust and 1 charcoal. >> 10 gunpowder
 
@@ -12,7 +13,7 @@
 ![Recipe npk fertilizer](https://raw.githubusercontent.com/waylanderou/almost-all-the-ores/1.14.4/recipe%20(2).png)
 ![Recipe gunpowder](https://raw.githubusercontent.com/waylanderou/almost-all-the-ores/1.14.4/recipe%20(1).png)
 
-## Underground Generation
+### Underground Generation
 
 **Peat** occurs in cold/temperate humid biomes (downfall > 0.75) like forest. It occurs much more frequently in very humid biomes like swamps (downfall > 0.85). It can be used in furnaces to burn 3 items.
 
@@ -30,12 +31,11 @@ Some gems ores only spawn in certain biomes. You can look up the complete list [
 
 ### Nether ores
 
-Some ores only spawn in the Nether: nether gold ore, nether coal ore, nether mithril ore. The latest is disabled by default.
+Enabled by default: nether gold ore, nether coal ore.
 
+## Platinum-group metals (PGMs)
 
-## Information about some blocks
-
-Platinum group metals (platinum, rhodium, palladium, ruthenium, osmium, iridium) are drops from 2 blocks: 
+PGMs (platinum, rhodium, palladium, ruthenium, osmium, iridium) are dropped by 2 blocks: 
 
 **Common platinum group metals** block drops _platinum_ (65% chance), _osmium_ (20%), _iridium_ (15%)
 
@@ -43,9 +43,6 @@ Platinum group metals (platinum, rhodium, palladium, ruthenium, osmium, iridium)
 
 They spawn in all biomes when enabled.
 You can enable/disable/config these two blocks separately in the config file.
-
-_Fun fact_ : Mithril ore emits a light level of 7.
-
 
 ## The Stone Age
 
@@ -59,8 +56,21 @@ If you need to use iron ore for other mods, you should use _Refined Iron Ore_, a
 
 JEI is recommended to know how to build the refiner as it has several parts, and you would definitely not guess how to build one on your own. However, I did not add JEI integration yet for the refiner recipes themselves, meaning that you can't know what the output materials are going to be. For now the only refiner recipes added are: refined iron ore from iron minerals, sulphur dust from pyrite. Those recipes are loaded only if the stone age option is enabled, because otherwise it does not make any sense to have them.
 
+## Configuration
 
-## Information for mod developpers
+### Choosing between manual and automatic
+
+Almost all the ores automatically activates relevant options for supported mods, and automatically changes a few harvest levels when the stone age feature is activated. If you'd rather set up ore generation manually, you should set _enablePlugAndPlay_ to _false_. If you want to use custom harvest levels instead of the default (automatic) ones, don't forget to set _useCustomHarvestLevelValues_ to _true_ in the [harvestlevels] section.
+
+### Blacklists
+
+You can prevent groups of minerals from spawning using blacklists in the config file. Each group of minerals has a list of biomes (empty by default) where its ores will not spawn. You have to write the full biome registry name otherwise it will not work. If you misspell a biome name, don't worry, the game will not crash. Of course this feature works with biomes from mods such as _Biomes O' Plenty_.
+
+E.g. you don't want copper minerals to spawn in plains, deserts, mountains, swamps, and rivers. Simply set the config option to this :
+
+`biomesBlacklistCopperOres = ["minecraft:plains", "minecraft:desert", "minecraft:mountains", "minecraft:swamp", "minecraft:river"]`
+
+### Tags
 
 You can look for tags [here](https://drive.google.com/open?id=1rKEwyd4F62oK5KrerS7pMAqumVNUVAj80HaLleeebIA) if you want to use this mod’s items in your recipes.
 
@@ -68,7 +78,29 @@ PGMs items are simply registered under their names in tags, e.g. iridium is regi
 
 ### About the Refiner
 
-You can make refiner recipes as it is Json based. Look inside the recipe folder to learn how to use it. You can use the "stoneagecondition" I made for my recipes if you need it, look at existing recipes to learn how to use it.
+You can make refiner recipes as it is Json based. It is quite straightforward so you should not need any explanations. You can find more examples in the [mod recipes folder](https://github.com/waylanderou/almost-all-the-ores/tree/1.15.1/src/main/resources/data/almostalltheores/recipes). The following recipe only has 1 output, but you can define more by adding result_b, result_c, and so on, until result_i, which is the last inventory slot of the refiner.
+
+`{`
+  `"type": "almostalltheores:refiner_serializer",`
+  `"refiningTime": 200,`
+  `"experience": 0.5,`
+  `"ingredient": {`
+	`"item": "almostalltheores:hematite"	`
+  `},`
+  `"result_a": {`
+    `"item": "almostalltheores:refined_iron_ore",`
+    `"count": 1`
+  `}`
+`}`
+ 
+You can use the "stoneagecondition" I made for my recipes if you need it. If you set stoneage to true, the game will only load the recipe if the Stone Age feature is enabled in the config file.
+
+`"conditions": [
+    {	
+      "type": "almostalltheores:stoneagecondition",
+      "stoneage": true
+    }
+]`
 
 If you want to make a refiner recipe that uses sulfuric acid in the left-upper slot, just make your recipe filename ends in _acid. e.g. mysuperrecipe_acid.json
 
@@ -94,7 +126,3 @@ The second most annoying one is the way mods add ores to biomes : sometimes they
 **More Ores in One** (1.0b_1.15.1) : Generation is blocked, but their recipes don't use tags.
 
 **Simple Ores** (1.14.4) : Generation is blocked, their recipes use tags, _except their smelting recipes_, so in the end you can't craft anything.
-
-### Known critical bugs with other mods
-
-Enabling the _hookVanillaGenOnly_ option in config causes a ConcurrentModificationException if you have **JAOPCA** installed.
