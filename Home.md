@@ -23,7 +23,7 @@
 
 **Anthracite** occurs in every biome. Burntime: 10 items. An anthracite block can burn up to 100 items.
 
-**Nitratine** only spawns in dry biomes, where downfall is inferior to 0.25. At the time of writing this, such biomes are : Desert biomes, Badlands biomes and Savanna. If you have custom biomes from mods which meet the downfall criteria, Nitratine will spawn in them too.
+**Nitratine (which drops saltpetre)** only spawns in dry biomes, where downfall is inferior to 0.25. At the time of writing this, such biomes are : Desert biomes, Badlands biomes and Savanna. If you have custom biomes from mods which meet the downfall criteria, Nitratine will spawn in them too.
 
 **Sulfur** spawns uncommonly in the overworld, in the form of pyrite in all biomes, and in the native form only in cold or warm biomes. It spawns much more frequently in the Nether as native sulfur.
 
@@ -50,7 +50,7 @@ This is a feature added in 1.0.1.0. You can activate this option in the configur
 
 There is a flint shears recipe to help you get a bed before you have iron, because you know, the phantoms ! Only 42 durability and cannot be used on leaves or grass.
 
-Copper minerals harvest level is changed from 1 (default) to 2, so you can't just bypass the stage where you have to make a refiner. Other metals minerals harvest level remains untouched, because it is already high enough (2 or 3).
+Depending on what mods you have (I have Tinkers' Construct in mind, even if it's not out yet), _you should most likely change copper minerals harvest level from 1 (default) to 2_, so you can't just bypass the stage where you have to make a refiner. Other metals minerals harvest level are fine, because it is already high enough (2 or 3).
 
 If you need to use iron ore for other mods, you should use _Refined Iron Ore_, as it is now the only item registered under the following tag: _forge:ores/iron_. You can make some by refining any iron mineral (Hematite, Magnetite, Limonite, Siderite, Telluric Iron).
 
@@ -60,7 +60,11 @@ JEI is recommended to know how to build the refiner as it has several parts, and
 
 ### Choosing between manual and automatic
 
-Almost all the ores automatically activates relevant options for supported mods, and automatically changes a few harvest levels when the stone age feature is activated. If you'd rather set up ore generation manually, you should set _enablePlugAndPlay_ to _false_. If you want to use custom harvest levels instead of the default (automatic) ones, don't forget to set _useCustomHarvestLevelValues_ to _true_ in the [harvestlevels] section.
+Almost all the ores automatically activates ore generation for supported mods. If you'd rather set up ore generation manually, you should set _enablePlugAndPlay_ to _false_ in the general section.
+
+### Custom harvest levels
+
+You can set custom harvest levels for most ores in the configuration file. Use 0 for wood, 1 for stone, 2 for iron, 3 for diamond, and 4 or 5 for modded materials stronger than diamond.
 
 ### Blacklists
 
@@ -93,7 +97,7 @@ You can make refiner recipes as it is Json based. It is quite straightforward so
   `}`
 `}`
  
-You can use the "stoneagecondition" I made for my recipes if you need it. If you set stoneage to true, the game will only load the recipe if the Stone Age feature is enabled in the config file.
+You can use the "stoneagecondition" I made for my recipes if you need it. If you set stoneage to true, the game will only load the recipe if the Stone Age feature is enabled in the config file. If you set it to false, the game will not load the recipe if the Stone Age feature is enabled.
 
 `"conditions": [
     {	
